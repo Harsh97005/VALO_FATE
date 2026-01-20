@@ -10,7 +10,7 @@ The Valorant Tactical Oracle is a modern full-stack web application that deliver
 👉 https://valofatefinal.vercel.app/
 
 ## 📦 GitHub Repository
-👉 https://github.com/Harsh97005/VALOFATE
+👉 https://github.com/Harsh97005/VALO_FATE
 
 ---
 
