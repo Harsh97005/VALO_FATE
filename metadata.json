@@ -1,0 +1,7 @@
+{
+  "name": "VALOFATE",
+  "description": "A personalized daily game fortune app for Valorant players. Get your daily agent suggestions, playstyle advice, and lucky maps based on your rank and role.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
